@@ -364,11 +364,6 @@ const translationsData: Record<Language, Translations> = {
           title: "Director de Consultoría y Transformación Operativa",
           description: "Responsable del desarrollo y liderazgo de las soluciones de consultoría, optimización de procesos y metodología Lean de ITSMA.",
         },
-        {
-          name: "Luis Alberto Pascucci",
-          title: "Responsable de Learning & Development",
-          description: "Formando a los mejores especialistas en mercancías peligrosas. Docente con más de 40 años de experiencia.",
-        },
       ],
       howWeDoIt: {
         title: "¿Cómo lo hacemos?",
@@ -641,11 +636,6 @@ const translationsData: Record<Language, Translations> = {
           name: "Marcelo Ricci",
           title: "Director of Consulting & Operational Transformation",
           description: "Responsible for the development and leadership of consulting solutions, process optimization, and Lean methodology at ITSMA.",
-        },
-        {
-          name: "Luis Alberto Pascucci",
-          title: "Head of Learning & Development",
-          description: "Training the finest specialists in dangerous goods. Educator with more than 40 years of experience.",
         },
       ],
       howWeDoIt: {

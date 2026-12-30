@@ -9,7 +9,6 @@ import Certification from "@/components/certification/Certification"
 import fernando from "@/../assets/owners photos/Fernando De Chiano.webp"
 import marcelo from "@/../assets/owners photos/Marcelo Ricci.webp"
 import natalia from "@/../assets/owners photos/Natalia Soledad Arata.webp"
-import alberto from "@/../assets/owners photos/Luis Alberto Pascucci.webp"
 import catamp from "@/../assets/certifications photos/catamp.webp"
 import iata from "@/../assets/certifications photos/iata.webp"
 import icao from "@/../assets/certifications photos/icao.webp"
@@ -19,7 +18,7 @@ import { useLanguage } from "@/context/LanguageContext"
 function Nosotros() {
     const { t } = useLanguage()
 
-    const ownerImages = [natalia.src, fernando.src, marcelo.src, alberto.src]
+    const ownerImages = [natalia.src, fernando.src, marcelo.src]
     const owners = t.nosotrosPage.owners.map((person, idx) => ({
         ...person,
         img: ownerImages[idx] || natalia.src,
